@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Privacy Policy — Wallpaper Orchestrator</title>
+  <meta name="description" content="Privacy policy for the Wallpaper Orchestrator desktop application." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2360cdff'/%3E%3Ctext x='50%25' y='58%25' text-anchor='middle' font-family='Segoe UI,system-ui,sans-serif' font-size='34' font-weight='700' fill='%23001'%3EW%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="/"><span class="brand-mark">W</span><span>Wallpaper Orchestrator</span></a>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/privacy.html">Privacy</a>
+      <a href="/terms.html">Terms</a>
+      <a href="/contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="legal">
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: 28 June 2026</p>
+
+    <p>
+      This Privacy Policy describes how the Wallpaper Orchestrator desktop application
+      ("the App", "we", "our") handles information when you install and use it.
+      Wallpaper Orchestrator is an independent open-source project and is not
+      affiliated with or endorsed by Pinterest, Inc.
+    </p>
+
+    <h2>1. Summary</h2>
+    <ul>
+      <li>The App runs locally on your computer.</li>
+      <li>We do not operate any backend server that receives your data.</li>
+      <li>The App only contacts third-party services that you explicitly configure (for example, Pinterest and GitHub) and only with the credentials you provide.</li>
+      <li>We do not collect analytics, telemetry or crash reports.</li>
+    </ul>
+
+    <h2>2. Information processed locally</h2>
+    <p>The App reads files from folders you configure on your own computer (for example, your image collection) and stores its settings in your user profile directory. These files never leave your machine unless you explicitly publish them.</p>
+
+    <h2>3. Information sent to Pinterest</h2>
+    <p>
+      When you connect your Pinterest account, the App uses the official Pinterest API
+      (<a href="https://developers.pinterest.com/" target="_blank" rel="noopener">developers.pinterest.com</a>)
+      to authenticate via OAuth 2.0 and to publish pins on your behalf.
+    </p>
+    <p>The following information is transmitted to Pinterest:</p>
+    <ul>
+      <li>Your OAuth authorization, which Pinterest exchanges for an access token. The access token is stored locally on your computer (encrypted using your operating system's secure storage) and is used only to call the Pinterest API.</li>
+      <li>The pins you choose to publish: image, title, description, destination link and board.</li>
+      <li>API requests required to list your boards, schedule pins and retrieve aggregated pin analytics.</li>
+    </ul>
+    <p>
+      Pinterest's handling of this data is governed by Pinterest's own
+      <a href="https://policy.pinterest.com/en/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a>
+      and Terms of Service.
+    </p>
+
+    <h2>4. Information sent to GitHub</h2>
+    <p>If you choose to use a GitHub repository as a temporary image host for your pins, the App uses a GitHub Personal Access Token you provide to upload and delete files in that repository through the official GitHub REST API. The token is stored locally on your computer.</p>
+
+    <h2>5. Cookies and tracking on this website</h2>
+    <p>This marketing website is a static page. It does not use cookies, does not run analytics scripts and does not embed third-party tracking pixels.</p>
+
+    <h2>6. Children</h2>
+    <p>Wallpaper Orchestrator is not directed to children under the age of 13, and we do not knowingly process information about children.</p>
+
+    <h2>7. Security</h2>
+    <p>OAuth access tokens and API tokens are stored locally using your operating system's secure storage (Windows DPAPI / macOS Keychain / libsecret on Linux). You can revoke a Pinterest authorization at any time in your <a href="https://www.pinterest.com/settings/apps/" target="_blank" rel="noopener">Pinterest account settings</a>, and you can delete a GitHub token at <a href="https://github.com/settings/tokens" target="_blank" rel="noopener">github.com/settings/tokens</a>.</p>
+
+    <h2>8. Your rights</h2>
+    <p>Because the App does not transmit data to us, we do not hold personal data about you. Requests to access, correct or delete your data should be directed to the relevant third party (Pinterest or GitHub).</p>
+
+    <h2>9. Changes to this policy</h2>
+    <p>We may update this Privacy Policy from time to time. The "Last updated" date at the top of this page reflects the latest version. Material changes will be highlighted on this page.</p>
+
+    <h2>10. Contact</h2>
+    <p>For any question about this Privacy Policy, please contact us via the <a href="/contact.html">contact page</a>.</p>
+  </main>
+
+  <footer class="footer">
+    <div>© <span id="year"></span> Wallpaper Orchestrator. Released under the MIT license.</div>
+    <div>
+      <a href="/privacy.html">Privacy</a> ·
+      <a href="/terms.html">Terms</a> ·
+      <a href="/contact.html">Contact</a> ·
+      <a href="https://github.com/egorlintos-spec/wallpaper-orchestrator" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

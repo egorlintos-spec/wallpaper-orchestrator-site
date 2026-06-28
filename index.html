@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Wallpaper Orchestrator — Pinterest publishing automation</title>
+  <meta name="description" content="Wallpaper Orchestrator is a desktop app that organizes image collections into category folders and publishes them to Pinterest with titles, descriptions and outbound links." />
+  <meta property="og:title" content="Wallpaper Orchestrator" />
+  <meta property="og:description" content="Desktop app for organizing image packs and publishing them to Pinterest with the official Pinterest API." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://wallpaper-orchestrator.vercel.app/" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2360cdff'/%3E%3Ctext x='50%25' y='58%25' text-anchor='middle' font-family='Segoe UI,system-ui,sans-serif' font-size='34' font-weight='700' fill='%23001'%3EW%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="/">
+      <span class="brand-mark">W</span>
+      <span>Wallpaper Orchestrator</span>
+    </a>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#how">How it works</a>
+      <a href="/privacy.html">Privacy</a>
+      <a href="/terms.html">Terms</a>
+      <a href="/contact.html">Contact</a>
+      <a class="btn-ghost" href="https://github.com/egorlintos-spec/wallpaper-orchestrator" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-inner">
+        <span class="pill">Desktop app · Windows · Open source (MIT)</span>
+        <h1>Publish your image packs to Pinterest, on autopilot.</h1>
+        <p class="lede">
+          Wallpaper Orchestrator is a desktop application that organizes local image
+          collections into category folders, attaches titles, descriptions and outbound
+          links, and publishes them to Pinterest through the official Pinterest API.
+        </p>
+        <div class="cta-row">
+          <a class="btn-primary" href="https://github.com/egorlintos-spec/wallpaper-orchestrator/releases" target="_blank" rel="noopener">Download</a>
+          <a class="btn-ghost" href="#how">See how it works</a>
+        </div>
+        <p class="muted small">Currently in active development. The Pinterest API integration is the focus of the upcoming v1.0.</p>
+      </div>
+    </section>
+
+    <section id="features" class="grid section">
+      <div class="card">
+        <h3>Category-based packs</h3>
+        <p>Drop images into <code>Ads</code>, <code>Magazine</code>, <code>Posters</code>, <code>Art</code> and <code>Other</code> folders. The app scans, optimizes and prepares each pack.</p>
+      </div>
+      <div class="card">
+        <h3>Auto-optimization</h3>
+        <p>Images are converted to JPEG, resized to a long edge of 1600 px and kept under Pinterest's per-file size budget.</p>
+      </div>
+      <div class="card">
+        <h3>Titles, descriptions, tags</h3>
+        <p>Pin metadata is generated from filenames and optional sidecar <code>.txt</code> files. Category-specific and popular hashtags are appended automatically.</p>
+      </div>
+      <div class="card">
+        <h3>Outbound link on every pin</h3>
+        <p>Every pin includes your configured destination URL — turning Pinterest impressions into real traffic.</p>
+      </div>
+      <div class="card">
+        <h3>Pinterest API (v1.0)</h3>
+        <p>Direct publishing through the official Pinterest API: pin creation, board selection and scheduling — no manual CSV upload.</p>
+      </div>
+      <div class="card">
+        <h3>Drip scheduler (v1.0)</h3>
+        <p>Spread your pins across the day with a configurable rate, time window and jitter to stay within Pinterest's best-practice limits.</p>
+      </div>
+    </section>
+
+    <section id="how" class="section">
+      <h2>How it works</h2>
+      <ol class="steps">
+        <li><strong>Drop images</strong> into category folders on your desktop.</li>
+        <li><strong>Scan &amp; optimize</strong> — the app prepares Pinterest-ready JPEGs.</li>
+        <li><strong>Authorize Pinterest</strong> once via OAuth in your browser.</li>
+        <li><strong>Publish or schedule</strong> pins directly through the Pinterest API.</li>
+        <li><strong>Track performance</strong> — impressions, saves and outbound clicks per pin.</li>
+      </ol>
+    </section>
+
+    <section class="section faq">
+      <h2>FAQ</h2>
+      <details>
+        <summary>Is this an official Pinterest product?</summary>
+        <p>No. Wallpaper Orchestrator is an independent open-source project that uses the public Pinterest API. It is not affiliated with or endorsed by Pinterest.</p>
+      </details>
+      <details>
+        <summary>What data is collected?</summary>
+        <p>The app runs locally on your computer. It does not collect analytics or send your images to any server other than Pinterest itself when you publish. See the <a href="/privacy.html">Privacy Policy</a> for details.</p>
+      </details>
+      <details>
+        <summary>Which platforms are supported?</summary>
+        <p>Windows 10/11 today. macOS and Linux builds are produced from the same source on each release.</p>
+      </details>
+      <details>
+        <summary>Where do I report bugs?</summary>
+        <p>Please open an issue on the <a href="https://github.com/egorlintos-spec/wallpaper-orchestrator/issues" target="_blank" rel="noopener">GitHub repository</a> or use the <a href="/contact.html">contact</a> form.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>© <span id="year"></span> Wallpaper Orchestrator. Released under the MIT license.</div>
+    <div>
+      <a href="/privacy.html">Privacy</a> ·
+      <a href="/terms.html">Terms</a> ·
+      <a href="/contact.html">Contact</a> ·
+      <a href="https://github.com/egorlintos-spec/wallpaper-orchestrator" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
